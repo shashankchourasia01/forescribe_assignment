@@ -1,7 +1,7 @@
-type Props = {
-  label: string;
-  variant?: "primary" | "secondary";
-};
+// type Props = {
+//   label: string;
+//   variant?: "primary" | "secondary";
+// };
 
 export default function ProviderButton({ label, variant = "primary" }: Props) {
   return (
