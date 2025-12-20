@@ -11,63 +11,63 @@ const cards = [
     subtitle: "Project Management",
     description:
       "We automatically resolve 25% of customer queries across desktop and mobile using Intercom bots.",
-    image: "/users/one.png",
+    image: "/users/gpt.png",
   },
   {
     title: "Notion",
     subtitle: "Project Management",
     description:
       "We automatically resolve 25% of customer queries across desktop and mobile using Intercom bots.",
-    image: "/users/one.png",
+    image: "/users/notion.png",
   },
   {
     title: "LinkedIn",
     subtitle: "Project Management",
     description:
       "We automatically resolve 25% of customer queries across desktop and mobile using Intercom bots.",
-    image: "/users/one.png",
+    image: "/users/Linkedin.png",
   },
   {
     title: "Canva",
     subtitle: "Project Management",
     description:
       "We automatically resolve 25% of customer queries across desktop and mobile using Intercom bots.",
-    image: "/users/one.png",
+    image: "/users/Canva.png",
   },
   {
     title: "Ariana",
     subtitle: "Customer Support",
     description:
       "We automatically resolve 25% of customer queries across desktop and mobile using Intercom bots.",
-    image: "/users/one.png",
+    image: "/users/two.png",
   },
   {
     title: "Andrew",
     subtitle: "Customer Support",
     description:
       "We automatically resolve 25% of customer queries across desktop and mobile using Intercom bots.",
-    image: "/users/one.png",
+    image: "/users/three.png",
   },
   {
     title: "Kate",
     subtitle: "Customer Support",
     description:
       "We automatically resolve 25% of customer queries across desktop and mobile using Intercom bots.",
-    image: "/users/one.png",
+    image: "/users/kate.png",
   },
   {
     title: "Jane Mary",
     subtitle: "Customer Support",
     description:
       "We automatically resolve 25% of customer queries across desktop and mobile using Intercom bots.",
-    image: "/users/one.png",
+    image: "/users/jane.png",
   },
   {
     title: "Paul",
     subtitle: "Customer Support",
     description:
       "We automatically resolve 25% of customer queries across desktop and mobile using Intercom bots.",
-    image: "/users/one.png",
+    image: "/users/paul.png",
   },
   {
     title: "Skype",
@@ -119,7 +119,7 @@ export default function CardGrid() {
           sm:grid-cols-2 
           md:grid-cols-3 
           lg:grid-cols-5 
-          gap-4
+          gap-2
         "
       >
         {cards.map((card, index) => (
