@@ -41,11 +41,11 @@ export default function LoginModal() {
         <div className="mt-6  space-y-3">
           <ProviderButton
             label="Continue with Google"
-            icon="/google.svg"
+            icon="https://www.svgrepo.com/show/475656/google-color.svg"
           />
           <ProviderButton
             label="Continue with Microsoft"
-            icon="/microsoft.svg"
+            icon="https://www.svgrepo.com/show/452062/microsoft.svg"
             variant="secondary"
           />
         </div>
